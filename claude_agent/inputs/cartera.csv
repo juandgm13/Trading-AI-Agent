@@ -19,3 +19,7 @@ fecha,activo,nombre,tipo,operacion,cantidad,precio,moneda,comision,broker,notas
 2026-11-20,AIR.PA,Airbus,accion,compra,0.826999,192.98,EUR,0.91,,tramo 2: orden limitada ejecutada 20-nov 10:28; comisión estimada 1 USD ≈ 0.91 EUR (como el tramo 1; ajustar si difiere)
 2026-11-20,EUR,Liquidez disponible,liquidez,venta,160.50,1,EUR,0,,usado para AIR.PA tramo 2 (159.59 EUR + 0.91 EUR de comisión; estimado)
 2026-12-01,EUR,Liquidez disponible,liquidez,compra,200,1,EUR,0,,aportación mensual de diciembre
+2026-12-15,SPY5.L,SPDR S&P 500 UCITS ETF (LSE),etf,compra,0.227418,703.55,USD,1,,tramo ETF: ejecutada 15-dic 09:50 (ID 3660480372); 160.00 USD + 1 USD comisión
+2026-12-15,EUR,Liquidez disponible,liquidez,venta,149.88,1,EUR,0,,usado para SPY5.L (148.95 EUR según bróker + 1 USD de comisión ≈ 0.93 EUR; EUR/USD implícito 1.0742)
+2026-12-15,IGLN.L,ETC iShares Physical Gold (LSE),etf,compra,1.114631,71.773,USD,1,,tramo 1 oro: ejecutada 15-dic 09:51 (ID 3660480803); 80.00 USD + 1 USD comisión
+2026-12-15,EUR,Liquidez disponible,liquidez,venta,75.41,1,EUR,0,,usado para IGLN.L (74.48 EUR según bróker + 1 USD de comisión ≈ 0.93 EUR; EUR/USD implícito 1.0742)
