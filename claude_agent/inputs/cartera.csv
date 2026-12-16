@@ -23,3 +23,5 @@ fecha,activo,nombre,tipo,operacion,cantidad,precio,moneda,comision,broker,notas
 2026-12-15,EUR,Liquidez disponible,liquidez,venta,149.88,1,EUR,0,,usado para SPY5.L (148.95 EUR según bróker + 1 USD de comisión ≈ 0.93 EUR; EUR/USD implícito 1.0742)
 2026-12-15,IGLN.L,ETC iShares Physical Gold (LSE),etf,compra,1.114631,71.773,USD,1,,tramo 1 oro: ejecutada 15-dic 09:51 (ID 3660480803); 80.00 USD + 1 USD comisión
 2026-12-15,EUR,Liquidez disponible,liquidez,venta,75.41,1,EUR,0,,usado para IGLN.L (74.48 EUR según bróker + 1 USD de comisión ≈ 0.93 EUR; EUR/USD implícito 1.0742)
+2026-12-16,REP.MC,Repsol,accion,venta,1,26.01,EUR,1,,venta de 1 de 2 acciones (alarma del informe: cierre < 26.28 € y Brent < 83 $); ejecutada 16-dic 14:37; 26.01 EUR - 1 EUR comisión = 25.01 EUR
+2026-12-16,EUR,Liquidez disponible,liquidez,compra,25.01,1,EUR,0,,importe neto de la venta de 1 REP.MC
